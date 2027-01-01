@@ -1,4 +1,3 @@
-# FlClash AlbumBackup Releases
+# FlClash Releases
 
-Public APK release channel for the private FlClash-AlbumBackup repository.
-Only compiled binaries and SHA256SUMS are published here; source code stays private.
+Public release channel for FlClash APK builds (binaries and SHA256SUMS only).
